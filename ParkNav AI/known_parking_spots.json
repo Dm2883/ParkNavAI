@@ -1,0 +1,22 @@
+[
+  {
+    "lat": 12.82229,
+    "lng": 80.0449,
+    "name": "Community Verified Spot #1",
+    "reports": 3,
+    "dominant_status": "available",
+    "location_type": "university",
+    "first_reported": "2026-04-08T20:52:47.313693",
+    "last_reported": "2026-04-08T20:52:50.624950"
+  },
+  {
+    "lat": 12.8237,
+    "lng": 80.04488,
+    "name": "Community Verified Spot #2",
+    "reports": 3,
+    "dominant_status": "available",
+    "location_type": "generic",
+    "first_reported": "2026-03-29T21:58:27.253336",
+    "last_reported": "2026-04-26T21:07:13.324286"
+  }
+]

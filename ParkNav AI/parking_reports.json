@@ -1,0 +1,123 @@
+[
+  {
+    "lat": 28.53079,
+    "lng": 77.21899,
+    "status": "available",
+    "hour": 20,
+    "location_type": "mall",
+    "timestamp": "2026-03-29T20:56:57.856696"
+  },
+  {
+    "lat": 12.82427,
+    "lng": 80.04835,
+    "status": "available",
+    "hour": 21,
+    "location_type": "university",
+    "timestamp": "2026-03-29T21:02:29.370570"
+  },
+  {
+    "lat": 12.82494,
+    "lng": 80.0456,
+    "status": "not_available",
+    "hour": 21,
+    "location_type": "university",
+    "timestamp": "2026-03-29T21:02:38.945062"
+  },
+  {
+    "lat": 12.82561,
+    "lng": 80.045,
+    "status": "not_available",
+    "hour": 21,
+    "location_type": "university",
+    "timestamp": "2026-03-29T21:02:43.448184"
+  },
+  {
+    "lat": 12.82516,
+    "lng": 80.04546,
+    "status": "available",
+    "hour": 21,
+    "location_type": "university",
+    "timestamp": "2026-03-29T21:02:51.868374"
+  },
+  {
+    "lat": 12.8237,
+    "lng": 80.04488,
+    "status": "available",
+    "hour": 21,
+    "location_type": "university",
+    "timestamp": "2026-03-29T21:58:27.253336",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.8237,
+    "lng": 80.04488,
+    "status": "available",
+    "hour": 7,
+    "location_type": "university",
+    "timestamp": "2026-04-04T07:32:13.551603",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.82229,
+    "lng": 80.0449,
+    "status": "available",
+    "hour": 20,
+    "location_type": "university",
+    "timestamp": "2026-04-08T20:52:47.313693",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.82229,
+    "lng": 80.0449,
+    "status": "available",
+    "hour": 20,
+    "location_type": "university",
+    "timestamp": "2026-04-08T20:52:49.063106",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.82229,
+    "lng": 80.0449,
+    "status": "available",
+    "hour": 20,
+    "location_type": "university",
+    "timestamp": "2026-04-08T20:52:50.624950",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.82229,
+    "lng": 80.0449,
+    "status": "available",
+    "hour": 20,
+    "location_type": "university",
+    "timestamp": "2026-04-08T20:52:54.944915",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.82229,
+    "lng": 80.0449,
+    "status": "available",
+    "hour": 20,
+    "location_type": "university",
+    "timestamp": "2026-04-08T20:52:59.169737",
+    "is_new_spot": false
+  },
+  {
+    "lat": 12.8237,
+    "lng": 80.04488,
+    "status": "available",
+    "hour": 21,
+    "location_type": "generic",
+    "timestamp": "2026-04-26T21:07:13.324286",
+    "is_new_spot": true
+  },
+  {
+    "lat": 12.8237,
+    "lng": 80.04488,
+    "status": "few_left",
+    "hour": 21,
+    "location_type": "university",
+    "timestamp": "2026-04-26T21:14:21.026856",
+    "is_new_spot": false
+  }
+]
